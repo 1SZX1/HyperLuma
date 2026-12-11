@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- 太阳 8 道放射光线 -->
+    <path
+        android:pathData="M40,32.8 L40,30.2 M40,49.2 L40,51.8 M31.8,41 L29.2,41 M48.2,41 L50.8,41 M34.2,35.2 L32.36,33.36 M45.8,35.2 L47.64,33.36 M34.2,46.8 L32.36,48.64 M45.8,46.8 L47.64,48.64"
+        android:strokeColor="#FF000000"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.5" />
+
+    <!-- 太阳本体 -->
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M40,41 m-5.2,0 a5.2,5.2 0 1,0 10.4,0 a5.2,5.2 0 1,0 -10.4,0" />
+
+    <!-- 上扬亮度曲线 -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M30,71 C40,70 46,66 53,61 C60,56 70,46 77,36"
+        android:strokeColor="#FF000000"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="3.6" />
+
+    <!-- 3 个控制圆点 -->
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M30,71 m-4.2,0 a4.2,4.2 0 1,0 8.4,0 a4.2,4.2 0 1,0 -8.4,0" />
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M53,61 m-4.2,0 a4.2,4.2 0 1,0 8.4,0 a4.2,4.2 0 1,0 -8.4,0" />
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M77,36 m-4.4,0 a4.4,4.4 0 1,0 8.8,0 a4.4,4.4 0 1,0 -8.8,0" />
+</vector>

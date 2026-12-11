@@ -1,0 +1,7 @@
+build/
+libs/
+*.keystore
+*.jks
+.DS_Store
+.idea/
+*.iml

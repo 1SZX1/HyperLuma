@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- 太阳柔和外辉光环 -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M40,41 m-14.5,0 a14.5,14.5 0 1,0 29,0 a14.5,14.5 0 1,0 -29,0"
+        android:strokeColor="#28FFD166"
+        android:strokeWidth="1.2" />
+
+    <!-- 太阳 8 道放射光线 -->
+    <path
+        android:pathData="M40,32.8 L40,30.2 M40,49.2 L40,51.8 M31.8,41 L29.2,41 M48.2,41 L50.8,41 M34.2,35.2 L32.36,33.36 M45.8,35.2 L47.64,33.36 M34.2,46.8 L32.36,48.64 M45.8,46.8 L47.64,48.64"
+        android:strokeColor="#FFFFC65C"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.4" />
+
+    <!-- 太阳本体圆盘 -->
+    <path android:pathData="M40,41 m-5.2,0 a5.2,5.2 0 1,0 10.4,0 a5.2,5.2 0 1,0 -10.4,0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="44"
+                android:endY="45"
+                android:startX="36"
+                android:startY="37"
+                android:type="linear">
+                <item
+                    android:color="#FFFFF1C2"
+                    android:offset="0.0" />
+                <item
+                    android:color="#FFFFC44D"
+                    android:offset="0.6" />
+                <item
+                    android:color="#FFFF9E2C"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- 曲线下方柔和光幕渐隐 -->
+    <path android:pathData="M30,71 C40,70 46,66 53,61 C60,56 70,46 77,36 L77,78 L30,78 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="54"
+                android:endY="78"
+                android:startX="54"
+                android:startY="36"
+                android:type="linear">
+                <item
+                    android:color="#3393C5FD"
+                    android:offset="0.0" />
+                <item
+                    android:color="#00091020"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- 上扬亮度曲线外发光层 -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M30,71 C40,70 46,66 53,61 C60,56 70,46 77,36"
+        android:strokeColor="#2EFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="7.2" />
+
+    <!-- 上扬亮度曲线主线 -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M30,71 C40,70 46,66 53,61 C60,56 70,46 77,36"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="3.4">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:endX="77"
+                android:endY="36"
+                android:startX="30"
+                android:startY="71"
+                android:type="linear">
+                <item
+                    android:color="#FF93C5FD"
+                    android:offset="0.0" />
+                <item
+                    android:color="#FFFFFFFF"
+                    android:offset="0.55" />
+                <item
+                    android:color="#FFFFE4A0"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- 端点 0（暗处最低点） -->
+    <path
+        android:fillColor="#FF0D182E"
+        android:pathData="M30,71 m-3.8,0 a3.8,3.8 0 1,0 7.6,0 a3.8,3.8 0 1,0 -7.6,0"
+        android:strokeColor="#FFBAE6FD"
+        android:strokeWidth="2.4" />
+
+    <!-- 端点 1（过渡转折点） -->
+    <path
+        android:fillColor="#FF0D182E"
+        android:pathData="M53,61 m-3.8,0 a3.8,3.8 0 1,0 7.6,0 a3.8,3.8 0 1,0 -7.6,0"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="2.4" />
+
+    <!-- 端点 2（高光峰值点） -->
+    <path
+        android:fillColor="#FF0D182E"
+        android:pathData="M77,36 m-4.0,0 a4.0,4.0 0 1,0 8.0,0 a4.0,4.0 0 1,0 -8.0,0"
+        android:strokeColor="#FFFFDF8E"
+        android:strokeWidth="2.4" />
+</vector>
